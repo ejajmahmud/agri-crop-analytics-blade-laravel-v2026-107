@@ -1,0 +1,8 @@
+{
+  "name": "enterprise/agri-crop-analytics-blade-laravel-v2026-107",
+  "description": "AgriTech Crop Analytics & Sensor Suite - PHP / Laravel & Blade",
+  "type": "project",
+  "require": {
+    "php": "^8.2"
+  }
+}
